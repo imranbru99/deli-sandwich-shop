@@ -249,5 +249,7 @@ Staff: counter notes and appointment updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
